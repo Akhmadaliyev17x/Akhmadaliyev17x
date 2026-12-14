@@ -41,7 +41,7 @@ I'm a mobile developer focused on **Flutter** and **native iOS**. I build produc
 | [**Yunix Taxi**](https://yunix.uz) | iOS & Flutter Developer | Real-time driver tracking, Yandex Maps, WidgetKit and Live Activities |
 | [**pDaftar**](https://pdaftar.uz) | Flutter Developer | Finance platform for small businesses, #1 in Finance on both stores |
 | [**Ustoz AI**](https://ustoz.ai) | Flutter Developer | 1M+ users platform, offline-first sync, real-time chat, Apple Pay |
-| [**eXodim**](https://exodim.uz) | Flutter Developer | Corporate app with 1C integration, attendance tracking, QR onboarding |
+| [**eXodim**](https://exodim.uz) | Flutter Developer | Corporate app with 1C integration, attendance tracking, financial analytics |
 | [**ITERA Green ELD**](https://iteragreen.com/en) | Flutter Developer | ELD application for commercial truck drivers (ISM International Group) |
 
 ## 📦 Package
